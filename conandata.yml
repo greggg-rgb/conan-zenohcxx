@@ -1,4 +1,4 @@
 sources:
   "1.5.1":
-    url: "https://github.com/eclipse-zenoh/zenoh-cpp/releases/download/1.5.1/zenohcpp-1.5.1-standalone.zip"
-    sha256: "c32f496a68975964df4f28a0e6d5c061448484424ace5f1a6ea149a8e461037c"
+    url: "https://github.com/eclipse-zenoh/zenoh-cpp/archive/refs/tags/1.5.1.tar.gz"
+    sha256: "df38a4cdaa56b7b506e05d912a899de06ce1c7aa517033007410e964f7f6c11b"
